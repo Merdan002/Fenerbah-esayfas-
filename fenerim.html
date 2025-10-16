@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fenerbahçe Spor Kulübü — Tanıtım</title>
+  <style>
+    :root{
+      --sari:#ffd400;
+      --lacivert:#002d62;
+      --bg:#f7f9fc;
+      --card:#ffffff;
+      --muted:#6b7280;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#ffffff);color:var(--lacivert);}
+    header{background:var(--lacivert);color:var(--sari);padding:28px 20px;display:flex;align-items:center;gap:18px}
+    .logo{width:76px;height:76px;border-radius:50%;background:conic-gradient(from 180deg at 50% 50%, var(--sari) 0 30%, var(--lacivert) 30% 100%);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,0.12)}
+    .logo span{font-weight:800;color:var(--lacivert);font-size:22px}
+    header h1{margin:0;font-size:20px}
+    header p{margin:0;font-size:13px;opacity:.9}
+
+    main{max-width:1100px;margin:28px auto;padding:0 20px}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:24px;align-items:center}
+    .hero-card{background:var(--card);padding:22px;border-radius:14px;box-shadow:0 8px 30px rgba(13,30,70,0.06)}
+    .hero h2{margin:0 0 8px 0;font-size:26px}
+    .hero p{margin:0;color:var(--muted);line-height:1.5}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:linear-gradient(90deg,var(--sari),#ffe07a);font-weight:700;color:var(--lacivert);margin-top:12px}
+
+    .info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+    .info{background:linear-gradient(180deg,#fff,#fbfdff);padding:14px;border-radius:12px;text-align:center}
+    .info h3{margin:6px 0 0 0}
+    .info p{margin:6px 0 0 0;color:var(--muted);font-size:13px}
+
+    .section{margin-top:28px}
+    .section h3{margin:0 0 12px 0}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(13,30,70,0.04)}
+
+    .achievements ul{padding-left:18px;margin:0;color:var(--muted)}
+    .stadium{display:flex;gap:18px;align-items:center}
+    .stadium .stadium-art{width:260px;height:160px;border-radius:10px;background:linear-gradient(180deg,var(--lacivert),#0b2a50);display:flex;align-items:center;justify-content:center;color:var(--sari);font-weight:800}
+
+    .players{display:flex;gap:14px;flex-wrap:wrap}
+    .player{width:calc(33.333% - 9px);background:linear-gradient(180deg,#fff,#fcfdff);padding:12px;border-radius:8px;text-align:center}
+    .player img{width:100%;height:110px;object-fit:cover;border-radius:6px}
+    .player small{display:block;color:var(--muted);margin-top:8px}
+
+    footer{margin:36px 0 80px 0;text-align:center;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .info-grid{grid-template-columns:repeat(2,1fr)}
+      .player{width:calc(50% - 9px)}
+    }
+    @media (max-width:520px){
+      .info-grid{grid-template-columns:1fr}
+      .player{width:100%}
+      header{padding:18px}
+    }
+
+    /* small animation */
+    .logo{animation:spin 10s linear infinite}
+    @keyframes spin{0%{transform:rotate(0deg)}50%{transform:rotate(6deg)}100%{transform:rotate(0deg)}}
+
+    /* accordion styles */
+    .accordion{margin-top:12px}
+    .acc-item{border-radius:10px;overflow:hidden;margin-bottom:8px}
+    .acc-title{background:#fff;padding:12px;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+    .acc-body{background:#fbfdff;padding:12px;display:none;color:var(--muted)}
+    .acc-title strong{font-weight:700;color:var(--lacivert)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo"><span>FB</span></div>
+    <div>
+      <h1>Fenerbahçe Spor Kulübü</h1>
+      <p>1907'de kurulmuş, İstanbul Kadıköy merkezli çok branşlı spor kulübü</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-card">
+        <h2>Fenerbahçe — Kısa Tanıtım</h2>
+        <p>Fenerbahçe Spor Kulübü, 1907 yılında İstanbul'da kurulmuş köklü bir spor kulübüdür. Sarı-lacivert renkleriyle bilinen kulüp; futbol, basketbol, voleybol gibi birçok branşta faaliyet göstermektedir. Kulübün ezeli rekabetleri ve geniş taraftar kitlesi Türkiye spor kültürünün önemli bir parçasıdır.</p>
+        <div class="badge">Resmi Renkler: Sarı & Lacivert</div>
+
+        <div class="info-grid">
+          <div class="info">
+            <h3>Kuruluş</h3>
+            <p>1907 — İstanbul (Kadıköy)</p>
+          </div>
+          <div class="info">
+            <h3>Stadyum</h3>
+            <p>Şükrü Saracoğlu Stadyumu (Kadıköy)</p>
+          </div>
+          <div class="info">
+            <h3>Branşlar</h3>
+            <p>Futbol, Basketbol, Voleybol, Yüzme ve daha fazlası</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3>Hızlı Bilgiler</h3>
+        <p style="color:var(--muted)">Aşağıdaki butonlarla kulüp hakkında hızlıca bilgi açıp kapatabilirsiniz.</p>
+        <div class="accordion">
+          <div class="acc-item">
+            <div class="acc-title" onclick="toggleAcc(0)"><strong>Tarihçe</strong><span>+</span></div>
+            <div class="acc-body">Fenerbahçe, 1907'de kuruldu. 20. yüzyıl boyunca Türk futbolunun şekillenmesinde önemli rol oynadı. Kulüp zamanla diğer spor dallarında da başarı elde etti ve Türkiye'nin önde gelen spor kulüplerinden biri haline geldi.</div>
+          </div>
+          <div class="acc-item">
+            <div class="acc-title" onclick="toggleAcc(1)"><strong>Başarılar</strong><span>+</span></div>
+            <div class="acc-body">Fenerbahçe; lig şampiyonlukları, kupa başarıları ve Avrupa kupalarında mücadelelerle tanınır. Kulübün futbol takımı, yıllarca Süper Lig'de üst sıralarda yer aldı.</div>
+          </div>
+          <div class="acc-item">
+            <div class="acc-title" onclick="toggleAcc(2)"><strong>Taraftar</strong><span>+</span></div>
+            <div class="acc-body">Geniş ve tutkulu bir taraftar kitlesi vardır. Kadıköy'de oynanan derbiler ve geceleri Şükrü Saracoğlu'ndaki atmosfer sıkça konuşulur.</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section achievements card">
+      <h3>Öne Çıkan Başarılar</h3>
+      <p style="color:var(--muted)">Aşağıda kulübün genel başarı alanlarına dair kısa bir özet bulabilirsiniz.</p>
+      <ul>
+        <li>Türkiye'de birçok lig şampiyonluğu ve kupa başarısı.</li>
+        <li>Basketbol ve voleybol takımlarıyla ulusal ve uluslararası turnuvalara katılım.</li>
+        <li>Avrupa kupalarında düzenli katılım ve zaman zaman çeyrek/yarı final seviyelerine ulaşma.</li>
+      </ul>
+    </section>
+
+    <section class="section stadium card">
+      <h3>Şükrü Saracoğlu Stadyumu</h3>
+      <div class="stadium">
+        <div class="stadium-art">ŞÜKRÜ<br>SARACOĞLU</div>
+        <div>
+          <p style="color:var(--muted)">Fenerbahçe'nin maçlarını oynadığı stadyum, kulübün Kadıköy'deki kalbi sayılır. Taraftar atmosferi ve stadyumdaki görsel şovlar maç günlerini unutulmaz kılar.</p>
+          <p style="margin-top:8px;color:var(--muted)"><em>Not:</em> İstatistikler, kapasite ve güncel bilgiler zamanla değişebilir. İsterseniz bu sayfaya güncel rakamları ekleyebilirim.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section card">
+      <h3>Öne Çıkan Branşlar ve Bazı İsimler</h3>
+      <p style="color:var(--muted)">Aşağıdaki oyuncu görselleri örnek amaçlıdır — isterseniz buraya gerçek fotoğraflar ve detaylı biyografiler ekleyebilirim.</p>
+      <div class="players">
+        <div class="player">
+          <img src="https://via.placeholder.com/400x220?text=Futbol" alt="Futbol">
+          <strong>Futbol Takımı</strong>
+          <small>Türkiye'nin önde gelen takımlarından biri.</small>
+        </div>
+        <div class="player">
+          <img src="https://via.placeholder.com/400x220?text=Basketbol" alt="Basketbol">
+          <strong>Basketbol Takımı</strong>
+          <small>Ulusal ve Avrupa kupalarında mücadele eden ekip.</small>
+        </div>
+        <div class="player">
+          <img src="https://via.placeholder.com/400x220?text=Voleybol" alt="Voleybol">
+          <strong>Voleybol Takımı</strong>
+          <small>Başarılı bir voleybol geçmişi.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section card">
+      <h3>Nasıl Kullanılır / Özelleştirme</h3>
+      <p style="color:var(--muted)">Bu tek dosyalık HTML sayfasını kendi ihtiyaçlarınıza göre kolayca düzenleyebilirsiniz. İsterseniz şunları yapabilirim:</p>
+      <ul style="color:var(--muted)">
+        <li>Güncel başkan, teknik direktör ve istatistikleri eklemek.</li>
+        <li>Gerçek oyuncu fotoğrafları, tarihler ve şampiyonluk sayılarını güncellemek.</li>
+        <li>Animasyonları artırmak, mobil görünümü iyileştirmek veya farklı bir renk teması eklemek.</li>
+      </ul>
+    </section>
+
+    <footer>
+      Bu sayfa örnek amaçlı hazırlanmıştır. Daha fazla içerik veya güncel veri isterseniz söyleyin, hemen ekleyeyim.
+    </footer>
+  </main>
+
+  <script>
+    function toggleAcc(i){
+      const items = document.querySelectorAll('.acc-item');
+      const body = items[i].querySelector('.acc-body');
+      const sign = items[i].querySelector('.acc-title span');
+      const isOpen = body.style.display === 'block';
+      body.style.display = isOpen ? 'none' : 'block';
+      sign.textContent = isOpen ? '+' : '-';
+    }
+  </script>
+</body>
+</html>
